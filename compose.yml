@@ -6,5 +6,8 @@ services:
       - "127.0.0.1:6334:6334"
     volumes:
       - ./.qdrant_storage:/qdrant/storage
+      - ./config.yaml:/qdrant/config/config.yaml
+    environment:
+      - QDRANT__SERVICE__API_KEY=${API_KEY:-RRUrW/anNGkz+c4W8ERAlP0/daYnli+7D2YNxEF/2eM=}
 volumes:
   qdrant_storage:
